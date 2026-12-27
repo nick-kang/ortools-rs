@@ -1,6 +1,6 @@
 [package]
 name = "ortools"
-description = "Unofficial safe Rust API for the or-tools CP-SAT solver"
+description = "Safe Rust API for the or-tools CP-SAT solver"
 version.workspace = true
 edition.workspace = true
 rust-version.workspace = true

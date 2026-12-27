@@ -1,6 +1,6 @@
 # ortools
 
-Unofficial Rust bindings for [or-tools](https://github.com/google/or-tools) CP-SAT solver.
+Rust bindings for the [or-tools](https://github.com/google/or-tools) CP-SAT solver.
 
 ```sh
 cargo add ortools

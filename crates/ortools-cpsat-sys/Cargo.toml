@@ -1,6 +1,6 @@
 [package]
 name = "ortools-cpsat-sys"
-description = "Unofficial low-level bindings to the or-tools CP-SAT solver"
+description = "Low-level bindings to the or-tools CP-SAT solver"
 version.workspace = true
 edition.workspace = true
 rust-version.workspace = true
